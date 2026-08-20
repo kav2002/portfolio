@@ -1,0 +1,38 @@
+Project 1: Revenue Gear / AutoSignal (Featured Project)
+- Title: Revenue Gear / AutoSignal
+- Subtitle: AI-powered Call Intelligence SaaS (Software as a Service)
+- Technologies Used: React, Node.js, TypeScript, Redis, BullMQ, Gemini API, Groq API, SaaS Architecture
+- Description: Kavya designed and built a full-stack call intelligence platform that processes sales calls at scale. It features a React frontend and a robust Node.js and TypeScript backend. He integrated Redis and BullMQ to run background jobs asynchronously, ensuring the app remains fast and responsive. 
+- LLM Integration: The platform utilizes Google Gemini and Groq APIs to automatically transcribe, analyze, and summarize sales calls. It extracts key user insights, action items, and performance metrics, eliminating hours of manual review.
+- Recruiter Takeaway: This project showcases production-ready backend systems engineering, including asynchronous queues, job processing, worker threads, and LLM optimization pipelines.
+
+Project 2: AI Voice Agent
+- Title: AI Voice Agent
+- Subtitle: Conversational Audio Agent
+- Technologies Used: LiveKit, FastAPI (Python), Next.js, Real-time Audio, AI Agents
+- Description: Built a low-latency, real-time voice chatbot capable of carrying out natural, human-like voice conversations. The interface is built with Next.js, while the backend orchestrator is built using Python FastAPI.
+- LiveKit Integration: LiveKit is used for low-latency real-time audio streaming. The system handles live voice inputs, processes them through an AI model, and streams generated vocal answers back to the caller in real time.
+- Recruiter Takeaway: Demonstrates expertise in real-time systems, WebRTC/WebSockets, streaming audio APIs, and conversational AI agent orchestration.
+
+Project 3: RTO Automation Pipeline
+- Title: RTO Automation Pipeline
+- Subtitle: Dealership Approval & Tracking System
+- Technologies Used: Google Apps Script, WhatsApp Cloud API, Webhooks, Automation
+- Description: Designed and deployed a live automation workflow for Bellad & Company multi-branch dealerships to handle vehicle Registration Certificate (RC) tracking, approval chains, and insurance renewals.
+- WhatsApp Integration: Built a custom webhook integration with Meta's WhatsApp Cloud API. Managers receive interactive WhatsApp messages with Yes/No buttons, and their responses are processed to log approval results in Google Sheets in real time.
+- Recruiter Takeaway: Proves ability to write commercial automation scripts with direct business impact, handling integrations with WhatsApp APIs and webhooks.
+
+Project 4: ATS Resume Analyzer
+- Title: ATS Resume Analyzer
+- Subtitle: Resume Matching & Scoring Engine
+- Technologies Used: Python, FastAPI, SQLite, Scoring Algorithm, PDF Generation
+- Description: A full-stack resume analysis tool that helps evaluate candidate applications against job descriptions. Built using a Python FastAPI backend and SQLite for data persistence.
+- Key Features: Designed a custom weighted scoring engine with synonym normalization and regex-based skill detection. It supports multi-job description comparison and generates automated PDF summary reports.
+- Recruiter Takeaway: Showcases data parsing, parsing algorithm design, and PDF generation backend pipelines.
+
+Project 5: Client Web Projects
+- Title: Client Web Projects
+- Subtitle: Full-Cycle Production Deployments
+- Technologies Used: React.js, WordPress, E-commerce, Deployment, WHMCS, Hosting
+- Description: Kavya independently designed, developed, and deployed e-commerce sites and business portfolios for real-world clients. One key project is Stackelio, a web site built with React.js.
+- Recruiter Takeaway: Demonstrates end-to-end capabilities, from frontend design to deployment, DNS, domain setup, hosting systems, and client delivery.

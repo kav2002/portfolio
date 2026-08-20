@@ -1,0 +1,27 @@
+Profile Summary:
+Kavya Koudi is a Full Stack Developer and Web Designer based in Hubballi, Karnataka, India. He builds internal automation systems, full-stack applications, and AI-integrated tools. Kavya has experience integrating large language models (Gemini, Groq) into real products. He is focused on backend and full-stack engineering, and specializes in building automation tools that solve real-world operational challenges.
+
+Education:
+- Bachelor of Computer Applications (BCA) from Karnatak University, Hubballi, Karnataka, India. Achieved a GPA of 8.5 CGPA.
+- Certification: Java Full Stack / MERN Stack Certification.
+
+Professional Experience:
+1. Full Stack Developer at Bellad & Company (Hubballi, India) | 2026 - Present:
+Bellad & Company is one of the region's largest multi-brand automobile dealerships. Kavya builds internal automation systems, managing data workflows and operations.
+- Designed and built a WhatsApp-based dealership approval workflow using Meta's WhatsApp Cloud API and Google Apps Script, handling webhook responses to log real-time approvals to Google Sheets.
+- Automates tracking systems for RC (Registration Certificate) tracking, insurance renewals, and MIS reporting for multiple dealership branches.
+- Maintains and enhances core internal developer-built tools, debugging workflows, and taking full ownership of operational scripts.
+
+2. Web Designer at TecoBytes (Apeiron Global) (Hubballi, India) | 2024 - 2026:
+Kavya owned the end-to-end frontend development and design for client websites across multiple business niches.
+- Custom-developed WordPress and HTML/CSS websites, deploying pages from visual mockups to active production environments.
+- Configured hosting servers, WHMCS platforms, managed domain systems, and handled client website migrations.
+
+3. Freelance & Agency Developer | 2022 - 2024:
+Spent two years developing client websites, e-commerce stores, and landing pages as a freelancer, gaining experience shipping commercial websites.
+
+Contact Information:
+- Email: kavyakoudi30@gmail.com
+- Location: Hubballi, Karnataka, India
+- LinkedIn: https://linkedin.com/in/kavya-koudib03289227
+- GitHub: https://github.com/kav2002

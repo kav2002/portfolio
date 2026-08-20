@@ -1,0 +1,37 @@
+Kavya Koudi's Skills and Tech Stack:
+
+Frontend Skills:
+- React.js: Proficient in building interactive single-page applications, handling component state, hooks, and responsive layouts.
+- JavaScript (ES6+): Deep understanding of async/await, DOM manipulation, arrays, and standard modern ES6 syntax.
+- Next.js: Experience building server-rendered and statically generated React applications.
+- HTML5 & CSS3: Experience in vanilla responsive CSS layout design, including CSS variables, flexbox, and grids.
+- Bootstrap 5: Experienced in using Bootstrap grid and utility classes for fast UI development.
+
+Backend & APIs Skills:
+- Node.js & Express: Skilled in writing REST APIs, handling requests/responses, CORS, security headers, rate limiting, and route structuring.
+- FastAPI (Python): Experience building high-performance, asynchronous REST APIs in Python.
+- REST API Design: Solid principles of API endpoints, routing, status codes, and JSON response formats.
+- WebSockets: Experience in building real-time communications.
+- Google Apps Script: Proficient in automating Google Workspace tasks (Sheets, Docs) and interfacing with external APIs.
+
+AI & LLM Integration Skills:
+- Gemini API: Connecting node.js and python apps to Google's Gemini models for text analysis, classification, and conversational UI.
+- Groq API: Leveraging ultra-low latency inference using Groq LPU pipelines for real-time applications.
+- LiveKit: Integrating LiveKit SDKs for real-time voice agents, WebRTC streaming, and voice chatbot features.
+- Prompt Automation: Designing robust system prompts, temperature settings, and safety attributes.
+
+Data & Infrastructure:
+- SQLite: Relational database design and queries for lightweight applications.
+- Redis: Utilizing Redis as a caching layer and in-memory broker.
+- BullMQ: Writing queues and background job workers for robust asynchronous message execution.
+- TypeScript: Solid understanding of types, interfaces, and compile-time checking in full-stack Node.js environments.
+
+Tools & Platforms:
+- Version Control: GitHub and Git workflows for collaborative development.
+- IDE: VS Code and Antigravity IDE.
+- CMS & Billing: WordPress custom template development, and WHMCS client billing integration.
+- Hosting: Domain registration, DNS records, WHM/cPanel configuration, and deployment management.
+
+Currently Learning:
+- Java Programming Language.
+- Advanced Backend System Architecture (scalability, microservices, system design patterns).
