@@ -11,7 +11,7 @@ import {
   Shield
 } from 'lucide-react';
 import kavyaPortrait from './assets/kavya-koudi.png';
-// import Chatbot from './components/Chatbot';
+import Chatbot from './components/Chatbot';
 
 
 function GitHubIcon({ size = 16, className = '', style = {} }: { size?: number; className?: string; style?: React.CSSProperties }) {
@@ -707,7 +707,7 @@ function App() {
           </div>
         </div>
       </div>
-      {/* <Chatbot /> */}
+      <Chatbot />
     </div>
   );
 }

@@ -1,27 +1,73 @@
-Profile Summary:
-Kavya Koudi is a Full Stack Developer and Web Designer based in Hubballi, Karnataka, India. He builds internal automation systems, full-stack applications, and AI-integrated tools. Kavya has experience integrating large language models (Gemini, Groq) into real products. He is focused on backend and full-stack engineering, and specializes in building automation tools that solve real-world operational challenges.
+About Kavya Koudi - Personal & Professional Profile:
 
-Education:
-- Bachelor of Computer Applications (BCA) from Karnatak University, Hubballi, Karnataka, India. Achieved a GPA of 8.5 CGPA.
-- Certification: Java Full Stack / MERN Stack Certification.
+PERSONAL DETAILS & QUICK FACTS:
+- Full Name: Kavya Koudi
+- Current Role: Full Stack Software Developer & Web Designer
+- Total Years of Experience: 3+ Years of professional web development and full-stack software engineering experience.
+- Current Place of Living / Residence: Hubballi, Karnataka, India
+- First Company: VS Bots (Hubballi, India), where Kavya started as Executive Web Developer (2023 - 2024).
+- Second Company: TecoBytes (Apeiron Global), Hubballi (2024 - 2026) as Web Designer.
+- Current Company: Bellad & Company, Hubballi (July 2026 - Present) as Full Stack Developer.
+- Educational Pathway: 
+  1. Diploma in Computer Science from Govt. Polytechnic, Hubballi (2018 - 2021) with 86% aggregate score.
+  2. Bachelor of Computer Applications (BCA) from Oxford College, Hubballi (affiliated with Karnatak University, Dharwad) (Graduated 2026 with 8.5 CGPA).
+- Contact Info: 
+  - Phone: +91 819 734 8730
+  - Email: kavyakoudi30@gmail.com
+  - LinkedIn: https://linkedin.com/in/kavya-koudib03289227
+  - GitHub: https://github.com/kav2002
+  - DOB: 30 september 2002
+PROFESSIONAL SUMMARY:
+Kavya Koudi is a Full Stack Software Developer with 3+ years of proven experience architecting, deploying, and maintaining live MERN stack web applications and production systems based in Hubballi, Karnataka, India. Currently engineering internal automation and AI systems for Bellad & Company (a large multi-brand automobile dealership), integrating Google Sheets, WhatsApp Cloud API, and real-time voice infrastructure. Java Full Stack (MERN) certified with a track record of independently taking client and production projects from concept to deployment.
 
-Professional Experience:
-1. Full Stack Developer at Bellad & Company (Hubballi, India) | 2026 - Present:
-Bellad & Company is one of the region's largest multi-brand automobile dealerships. Kavya builds internal automation systems, managing data workflows and operations.
-- Designed and built a WhatsApp-based dealership approval workflow using Meta's WhatsApp Cloud API and Google Apps Script, handling webhook responses to log real-time approvals to Google Sheets.
-- Automates tracking systems for RC (Registration Certificate) tracking, insurance renewals, and MIS reporting for multiple dealership branches.
-- Maintains and enhances core internal developer-built tools, debugging workflows, and taking full ownership of operational scripts.
+TECHNICAL SKILLS:
+- Frontend: React.js, JavaScript (ES6+), HTML5, CSS3, Responsive Web Design.
+- Backend & APIs: Node.js, Express.js, REST API design, MongoDB, Google Apps Script.
+- Tools & Platforms: GitHub, GIT, VS Code, WordPress, Canva, Antigravity IDE, Automa.
+- AI / LLM Integration: RAG pipelines (LLM), Gemini/Groq APIs, Sarvam.
+- Hosting & Server: cPanel, Web Hosting, Domain & Server Administration.
+- Security & Protocols: Cross Origin Resource Sharing (CORS), JWT Authentication.
 
-2. Web Designer at TecoBytes (Apeiron Global) (Hubballi, India) | 2024 - 2026:
-Kavya owned the end-to-end frontend development and design for client websites across multiple business niches.
-- Custom-developed WordPress and HTML/CSS websites, deploying pages from visual mockups to active production environments.
-- Configured hosting servers, WHMCS platforms, managed domain systems, and handled client website migrations.
+WORK EXPERIENCE & CAREER PROGRESSION:
 
-3. Freelance & Agency Developer | 2022 - 2024:
-Spent two years developing client websites, e-commerce stores, and landing pages as a freelancer, gaining experience shipping commercial websites.
+1. Bellad & Company | Hubballi, India
+   - Role: Full Stack Developer
+   - Duration: July 2026 - Present
+   - Details: Works as a Full Stack Developer at Bellad & Company, one of the region's largest multi-brand automobile dealerships.
+   - Key Achievements:
+     - Designed and developed internal automation tools using Google Apps Script and Google Sheets, streamlining manual workflows across departments.
+     - Built an automated email reply bot to handle routine customer/vendor queries, reducing manual response time and ensuring consistent turnaround.
+     - Developed a web application to collect and manage Google Reviews, helping track customer feedback and improve online reputation.
+     - Building an AI-powered outbound voice calling platform (FastAPI + LiveKit Agents) with real-time STT->LLM->TTS pipelines and a Next.js admin dashboard.
 
-Contact Information:
-- Email: kavyakoudi30@gmail.com
-- Location: Hubballi, Karnataka, India
-- LinkedIn: https://linkedin.com/in/kavya-koudib03289227
-- GitHub: https://github.com/kav2002
+2. TecoBytes (Apeiron Global) | Hubballi, India
+   - Role: Web Designer
+   - Duration: 2024 - 2026 (2 years)
+   - Details: Served as Web Designer owning end-to-end frontend development for client websites across multiple industries.
+   - Key Achievements:
+     - Custom-developed WordPress and HTML/CSS/React.js websites, deploying pages from visual mockups to active production environments.
+     - Developed and customized e-commerce websites for clients, integrating payment gateways and managing design through deployment independently.
+     - Experience deploying and managing websites across multiple hosting environments, with working knowledge of WHMCS, hosting services, domain management, and promotional coupon configuration.
+
+3. VS Bots | Hubballi, India (First Company)
+   - Role: Executive Web Developer
+   - Duration: 2023 - 2024 (1 year)
+   - Details: VS Bots was Kavya Koudi's first corporate/agency employer where he served as Executive Web Developer.
+   - Key Achievements:
+     - Developed responsive and user-friendly websites using HTML, CSS, JavaScript, and WordPress.
+     - Worked on website content, on-page SEO improvements, and Google My Business (GMB) listings.
+
+4. Freelance & Agency Projects (2022 - 2024):
+   - Spent two years developing client websites, e-commerce stores, and landing pages independently.
+
+PROJECT HIGHLIGHTS:
+- RAG-Based Company Assistant: MERN stack chatbot trained on internal company documents; used LLM APIs with document retrieval to answer natural-language questions about the company.
+- AI Voice Calling Agent: FastAPI + LiveKit Agents outbound voice platform with real-time STT->LLM->TTS pipeline, Next.js dashboard, multi-tenant campaign scheduling, Google Sheets as backend datastore.
+- ATS Resume Analyzer: Python FastAPI + SQLite backend, weighted scoring engine, multi-JD comparison, PDF report generation.
+
+CERTIFICATIONS:
+- Java Full Stack (MERN Stack) Certification — Apponix Technologies, Bangalore (Jan 2023 - Jun 2023).
+
+EDUCATION:
+- BCA (Bachelor of Computer Applications): Oxford College, Hubballi | Karnatak University, Dharwad (2026 | 8.5 CGPA).
+- Diploma in Computer Science: Govt. Polytechnic, Hubballi (2018 - 2021 | 86% Aggregate).

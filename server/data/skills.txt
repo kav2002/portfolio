@@ -32,6 +32,10 @@ Tools & Platforms:
 - CMS & Billing: WordPress custom template development, and WHMCS client billing integration.
 - Hosting: Domain registration, DNS records, WHM/cPanel configuration, and deployment management.
 
+Security & Protocols:
+- CORS: Configuring Cross-Origin Resource Sharing policies to protect APIs from unauthorized origins.
+- JWT: Implementing JSON Web Tokens for secure stateless authentication and session handling.
+
 Currently Learning:
 - Java Programming Language.
 - Advanced Backend System Architecture (scalability, microservices, system design patterns).
