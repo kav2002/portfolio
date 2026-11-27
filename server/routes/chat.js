@@ -140,25 +140,33 @@ Instructions:
 
     const geminiKey = process.env.GEMINI_API_KEY;
     const hasGemini = geminiKey && geminiKey !== 'YOUR_GEMINI_API_KEY_HERE';
+    const geminiModels = [
+      'gemini-flash-lite-latest',
+      'gemini-3.5-flash-lite',
+      'gemini-3.8-flash'
+    ];
 
     if (hasGemini) {
-      try {
-        console.log('Attempting answer generation with Gemini API...');
-        const genAI = new GoogleGenerativeAI(geminiKey);
-        const model = genAI.getGenerativeModel({ model: 'gemini-1.5-flash' });
+      const genAI = new GoogleGenerativeAI(geminiKey);
+      for (const modelName of geminiModels) {
+        try {
+          console.log(`Attempting answer generation with Gemini API (${modelName})...`);
+          const model = genAI.getGenerativeModel({ model: modelName });
 
-        const chatSession = model.startChat({
-          history: [],
-          generationConfig: {
-            maxOutputTokens: 300,
-            temperature: 0.2, // Low temperature to prevent hallucination and stick to context
-          }
-        });
+          const chatSession = model.startChat({
+            history: [],
+            generationConfig: {
+              maxOutputTokens: 500,
+              temperature: 0.2, // Low temperature to prevent hallucination and stick to context
+            }
+          });
 
-        const result = await chatSession.sendMessage(systemPrompt + `\n\nUser Question: ${sanitizedMessage}`);
-        botReply = result.response.text().trim();
-      } catch (geminiError) {
-        console.error('Gemini API call failed, attempting Groq fallback:', geminiError.message);
+          const result = await chatSession.sendMessage(systemPrompt + `\n\nUser Question: ${sanitizedMessage}`);
+          botReply = result.response.text().trim();
+          if (botReply) break;
+        } catch (geminiError) {
+          console.error(`Gemini API (${modelName}) failed:`, geminiError.message);
+        }
       }
     } else {
       console.log('Gemini API key is unconfigured, skipping to Groq fallback check.');
@@ -182,13 +190,13 @@ Instructions:
             'Content-Type': 'application/json'
           },
           body: JSON.stringify({
-            model: 'groq/compound-mini',
+            model: 'qwen/qwen3.8-27b',
             messages: [
               { role: 'system', content: systemPrompt },
               { role: 'user', content: sanitizedMessage }
             ],
             temperature: 0.2,
-            max_tokens: 300
+            max_tokens: 500
           })
         });
 

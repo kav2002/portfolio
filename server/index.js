@@ -1,9 +1,13 @@
+import dns from 'dns';
 import express from 'express';
 import cors from 'cors';
 import helmet from 'helmet';
 import dotenv from 'dotenv';
 import path from 'path';
 import { fileURLToPath } from 'url';
+
+// Prefer IPv4 first to avoid slow IPv6 connection timeouts on external LLM API calls
+dns.setDefaultResultOrder('ipv4first');
 
 import connectDB from './config/db.js';
 import chatRouter from './routes/chat.js';
